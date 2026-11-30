@@ -19,7 +19,7 @@ from pathlib import Path
 
 from PIL import Image, ImageColor, ImageDraw, ImageFont
 
-LINES = ["2x Founder 🚀", "Building Taxwire 💰", "Foodie 🍜", "Bookworm 📚", "Cyclist 🚴", "Occasionally creating stakeholder value 📈"]
+LINES = ["2x Founder 🚀", "Building at Common Room 🎯", "Foodie 🍜", "Bookworm 📚", "Cyclist 🚴", "Occasionally creating stakeholder value 📈"]
 W, H = 648, 60
 SIZE, BASELINE = 28, 40
 FRAME_MS = 40
@@ -55,20 +55,18 @@ SPRITES = {
         "....AYYA....",
         ".....AA.....",
     ],
-    "💰": [
-        "....oooo....",
-        "...oGggGo...",
-        "....oGGo....",
-        "...ooGGoo...",
-        "..oGggGGGo..",
-        ".oGgGGGGGGo.",
-        ".oGGGKKGGGo.",
-        ".oGGKGGGGGo.",
-        ".oGGGKKGGGo.",
-        ".oGGGGGKGGo.",
-        ".oGGGKKGGGo.",
-        ".oGGGGGGGGo.",
-        "..oGGGGGGo..",
+    "🎯": [
+        "...oooooo...",
+        ".ooRRRRRRoo.",
+        ".oRRWWWWRRo.",
+        "oRRWWRRWWRRo",
+        "oRWWRYYRWWRo",
+        "oRWRYYYYRWRo",
+        "oRWRYYYYRWRo",
+        "oRWWRYYRWWRo",
+        "oRRWWRRWWRRo",
+        ".oRRWWWWRRo.",
+        ".ooRRRRRRoo.",
         "...oooooo...",
     ],
     "🍜": [

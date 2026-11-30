@@ -16,12 +16,13 @@
 <!-- ═══════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img alt="2x Founder, Building Taxwire, Foodie, Bookworm, Cyclist, Occasionally creating stakeholder value" src="dist/tagline.gif" width="100%" />
+  <img alt="2x Founder, Building at Common Room, Foodie, Bookworm, Cyclist, Occasionally creating stakeholder value" src="dist/tagline.gif" width="100%" />
 </p>
 
 ## About Me
 
-- Founding Engineer at [Taxwire](https://taxwire.com) — building a sales tax engine
+- Senior Software Engineer at [Common Room](https://www.commonroom.io) (by Zoom), the revenue platform that turns buyer intelligence into pipeline
+- Previously Founding Engineer at [Taxwire](https://taxwire.com), building a sales tax engine
 - Previously co-founded [Orai](https://www.orai.com) (AI speech coach, 1M+ users, Forbes 30 Under 30) and [CopyCat](https://copycat-site.webflow.io/) (Figma → React, 20k+ users)
 - Into AI, philosophy, food and making complex things simple
 - Ex-professional cyclist, certified mountaineer, semi-pro gamer, occasional musician
